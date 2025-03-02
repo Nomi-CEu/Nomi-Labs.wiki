@@ -28,7 +28,7 @@ Text Height (Not)
 
 The result should look like:
 
-![bqu-demo](https://github.com/user-attachments/assets/339f7f34-0cda-4d3b-9673-5b5debfd1a91)
+![bqu-demo-optimized](https://github.com/user-attachments/assets/1624a853-d88b-4e14-9e14-dd3ed8a56245)
 
 Underlined and blue pulsing text are links, italicised and green pulsing text are copies.
 
