@@ -53,11 +53,11 @@ For disabled interactive elements, it is important to note:
 ## Examples
 
 ### Copies
-`<{copy}>HI<{copy}>` will copy 'HI', and displays 'HI'.
-`<{copy}>Complex Text<|>Placeholder<{copy}>` will copy 'Complex Text', and displays 'HI'.
-`<{copy}>Link<|>Display<|>disabled<{copy}>` will not have mouse interactions (be disabled), and displays 'Display'.
+- `<{copy}>HI<{copy}>` will copy 'HI', and displays 'HI'.
+- `<{copy}>Complex Text<|>Placeholder<{copy}>` will copy 'Complex Text', and displays 'HI'.
+- `<{copy}>Link<|>Display<|>disabled<{copy}>` will not have mouse interactions (be disabled), and displays 'Display'.
 
 ### Links
-`<{link}>HI<{link}>` will open the link 'HI', and displays 'HI'.
-`<{link}>Complex Text<|>Placeholder<{link}>` will open the link 'Complex Text', and displays 'HI'.
-`<{link}>Link<|>Display<|>disabled<{link}>` will not have mouse interactions (be disabled), and displays 'Display'.
+- `<{link}>HI<{link}>` will open the link 'HI', and displays 'HI'.
+- `<{link}>Complex Text<|>Placeholder<{link}>` will open the link 'Complex Text', and displays 'HI'.
+- `<{link}>Link<|>Display<|>disabled<{link}>` will not have mouse interactions (be disabled), and displays 'Display'.
