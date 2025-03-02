@@ -7,7 +7,7 @@ Links open a link when you click them, Copies saves something to the clipboard.
 As a demonstration, you can paste the following description into a new quest:
 <details>
 <summary>Example Description</summary>
-<code>
+<pre><code>
 §bHello: This is a Test:
 
 Disabled Link: <{link}>Link<|>Display<|>disabled<{link}>
@@ -23,7 +23,7 @@ Text Height
 
 <{link}>Normal<{link}>
 Text Height (Not)
-</code>
+</code></pre>
 </details>
 
 The result should look like:
